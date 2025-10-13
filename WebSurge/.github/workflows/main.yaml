@@ -13,7 +13,7 @@ jobs:
       - name: Checkout del repositorio
         uses: actions/checkout@v4
         with:
-        submodules: false
+          submodules: false
 
       - name: Instalar Node.js
         uses: actions/setup-node@v4
