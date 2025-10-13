@@ -12,8 +12,6 @@ jobs:
     steps:
       - name: Checkout del repositorio
         uses: actions/checkout@v4
-        with:
-          submodules: false
 
       - name: Instalar Node.js
         uses: actions/setup-node@v4
